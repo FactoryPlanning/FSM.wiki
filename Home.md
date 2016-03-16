@@ -1,5 +1,3 @@
-# Welcome to the FSM wiki!
-
 ***
 
 # About
@@ -37,3 +35,6 @@ More information and support can be given by:
 [Professorship of Factory Planning and Factory Management / Professur Fabrikplanung und Fabrikbetrieb of Technische Universität Chemnitz, Germany](https://www.tu-chemnitz.de/mb/FabrPlan/index.php.en)
 
 [digital-planning](http://www.digital-planning.de/index.php)
+
+
+***
