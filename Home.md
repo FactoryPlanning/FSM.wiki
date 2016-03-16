@@ -24,7 +24,7 @@ Some simple examples illustrate the practical usage of FSM (see [Examples](https
 # References
 More information can be found in the following publications:
 
-Hendrik Hopf: Methodik zur Fabriksystemmodellierung im Kontext von Energie- und Ressourceneffizienz. Wiesbaden: Springer Fachmedien, 2016. [(1) Springer](http://www.springer.com/de/book/9783658115982?wt_mc=ThirdParty.SpringerLink.3.EPR653.About_eBook) [(2) Springer Link](http://link.springer.com/book/10.1007/978-3-658-11599-9) 
+Hendrik Hopf: Methodik zur Fabriksystemmodellierung im Kontext von Energie- und Ressourceneffizienz. Wiesbaden: Springer Fachmedien, 2016. [(1) Springer](http://www.springer.com/de/book/9783658115982?wt_mc=ThirdParty.SpringerLink.3.EPR653.About_eBook)  [(2) Springer Link](http://link.springer.com/book/10.1007/978-3-658-11599-9) 
 
 Hendrik Hopf & Egon Müller: FSM _ER_ – Systematic Approach for Modeling Energy and Resource Efficient Factories. Proceedings of the 2016 International Conference on Industrial Engineering and Operations Management
 Kuala Lumpur, Malaysia, March 8-10, 2016.
