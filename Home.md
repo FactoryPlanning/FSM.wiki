@@ -15,10 +15,11 @@ Therefore, FSM offers two-dimensional graphics with unified symbols which can be
 The underlying method FSM _ER_  aims at the holistic, methodical and model-based description, explanation and design of factory systems focusing on the objectives energy efficiency and resource efficiency. Building on that, FSM _I_  is used to model the information systems as further view on the factory (under development).
 
 # Usage
+At the moment, beside of paper and pencil, the easiest way for the application of FSM is to use the MS Visio files (*.vsd) because the symbols, models etc. are made with this tool. There are also some functions (e.g. catch points or shapes) included to support the graphical modeling.
 
-The Reference Card can be used for the general application of FSM (see [Reference-Notation](https://github.com/FactoryPlanning/FSM/tree/master/Reference-Notation)).
+In addition, the Reference Card gives an overview on the fundamental modeling elements (see [Reference-Notation](https://github.com/FactoryPlanning/FSM/tree/master/Reference-Notation)).
 
-Some simple examples illustrate the practical usage of FSM (see [Examples](https://github.com/FactoryPlanning/FSM/tree/master/Examples)).
+Furthermore, some simple examples illustrate the practical usage of FSM (see [Examples](https://github.com/FactoryPlanning/FSM/tree/master/Examples)).
 
 
 # References
