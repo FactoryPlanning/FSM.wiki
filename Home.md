@@ -1,4 +1,10 @@
 ***
+# Quick Start
+At the moment, beside of paper and pencil, the easiest way for the application of FSM is to use the MS Visio files (*.vsd) because the symbols, models etc. are made with this tool. There are also some functions (e.g. catch points or shapes) included to support the graphical modeling.
+
+In addition, the Reference Card gives an overview on the fundamental modeling elements (see [Reference-Notation](https://github.com/FactoryPlanning/FSM/tree/master/Reference-Notation)).
+
+Furthermore, some simple examples illustrate the practical usage of FSM (see [Examples](https://github.com/FactoryPlanning/FSM/tree/master/Examples)).
 
 # About
 Systems, processes and other components of a factory or production can be described and illustrated by the Factory System Modeling (FSM). This is necessary because the factory is a complex system with a variety of different and linked elements and it is planned and used by various persons and departments.
@@ -11,14 +17,6 @@ With the help of FSM, the factory and its components can be modelled
 Therefore, FSM offers two-dimensional graphics with unified symbols which can be used with pencil and paper without the need of further tools. Thus, interdisciplinary planning teams are enabled to develop visualized Solutions.
 
 The underlying method FSM _ER_  aims at the holistic, methodical and model-based description, explanation and design of factory systems focusing on the objectives energy efficiency and resource efficiency. Building on that, FSM _I_  is used to model the information systems as further view on the factory (under development).
-
-# Usage
-At the moment, beside of paper and pencil, the easiest way for the application of FSM is to use the MS Visio files (*.vsd) because the symbols, models etc. are made with this tool. There are also some functions (e.g. catch points or shapes) included to support the graphical modeling.
-
-In addition, the Reference Card gives an overview on the fundamental modeling elements (see [Reference-Notation](https://github.com/FactoryPlanning/FSM/tree/master/Reference-Notation)).
-
-Furthermore, some simple examples illustrate the practical usage of FSM (see [Examples](https://github.com/FactoryPlanning/FSM/tree/master/Examples)).
-
 
 # References
 More information can be found in the following publications:
