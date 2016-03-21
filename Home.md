@@ -1,6 +1,6 @@
 ***
 # Quick Start
-At the moment, beside of paper and pencil, the easiest way for the application of FSM is to use the MS Visio files (*.vsd) because the symbols, models etc. are made with this tool. There are also some functions (e.g. catch points or shapes) included to support the graphical modeling.
+At the moment, beside of paper and pencil, the easiest way for the application of FSM is to use the MS Visio files (*.vsd) because the symbols, models etc. are made with this tool. There are also some functions (e.g. catch points or shapes) included to support the graphical modeling. Therefore, the quick start files can be used as template for own models (see [QuickStart](https://github.com/FactoryPlanning/FSM/tree/master/QuickStart)).
 
 In addition, the Reference Card gives an overview on the fundamental modeling elements (see [Reference-Notation](https://github.com/FactoryPlanning/FSM/tree/master/Reference-Notation)).
 
