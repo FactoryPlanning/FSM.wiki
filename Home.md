@@ -1,8 +1,6 @@
 ***
 # Quick Start
-At the moment, beside of paper and pencil, the easiest way for the application of FSM is to use the MS Visio files (*.vsd) because the symbols, models etc. are made with this tool. There are also some functions (e.g. catch points or shapes) included to support the graphical modeling. Therefore, the quick start files can be used as template for own models (see [QuickStart](https://github.com/FactoryPlanning/FSM/tree/master/QuickStart)).
-
-In addition, the Reference Card gives an overview on the fundamental modeling elements (see [Reference-Notation](https://github.com/FactoryPlanning/FSM/tree/master/Reference-Notation)).
+At the moment, beside of paper and pencil, the easiest way for the application of FSM is to use the MS Visio files (*.vsd) because the symbols, models etc. are made with this tool. There are also some functions (e.g. catch points or shapes) included to support the graphical modeling. Therefore, the quick start files can be used as template for own models (see [QuickStart](https://github.com/FactoryPlanning/FSM/tree/master/QuickStart)). It is also possible to use the FSM shaps (*.drawio) for modelling with draw.io
 
 Furthermore, some simple examples illustrate the practical usage of FSM (see [Examples](https://github.com/FactoryPlanning/FSM/tree/master/Examples)).
 
@@ -16,7 +14,7 @@ With the help of FSM, the factory and its components can be modelled
 
 Therefore, FSM offers two-dimensional graphics with unified symbols which can be used with pencil and paper without the need of further tools. Thus, interdisciplinary planning teams are enabled to develop visualized solutions.
 
-The underlying method FSM _ER_  aims at the holistic, methodical and model-based description, explanation and design of factory systems focusing on the objectives energy efficiency and resource efficiency. Building on that, FSM _I_  is used to model the information systems as further perspective on the factory (under development).
+The underlying method FSM _ER_  aims at the holistic, methodical and model-based description, explanation and design of factory systems focusing on the objectives energy efficiency and resource efficiency. Building on that, FSM _I_  is used to model the information systems as further perspective on the factory.
 
 # References
 More information can be found in the following publications:
